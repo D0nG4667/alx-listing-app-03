@@ -14,7 +14,7 @@
 As part of **Milestone 1**, the Property Detail Page has been implemented with Tailwind CSS and dynamic components.  
 This page demonstrates the integration of **PropertyDetail**, **BookingSection**, and **ReviewSection** into a responsive layout.
 
-🔗 **Live Preview:** [Villa Arrecife Beach House](https://alx-listing-app-01.gabcares.xyz/property/villa-arrecife-beach-house)
+🔗 **Live Preview:** [Booking Page](https://alx-listing-app-03.gabcares.xyz/booking)
 
 ### ✨ Features
 
@@ -25,7 +25,6 @@ This page demonstrates the integration of **PropertyDetail**, **BookingSection**
 - Amenities list with icons and labels
 - Booking section with nightly price, date pickers, and total cost calculation
 - Review section with avatars, star ratings, and comments
-
 
 ---
 
@@ -46,61 +45,179 @@ This page demonstrates the integration of **PropertyDetail**, **BookingSection**
 ## 🧱 Folder Structure
 
 ```folder
-└── 📁alx-listing-app-00
-    ├── 📁components
-    │   ├── 📁common
-    │   │   ├── Button.tsx
-    │   │   ├── Card.tsx
-    │   │   ├── CardGrid.tsx
-    │   │   ├── DiscountBadge.tsx
-    │   │   ├── FilterMenu.tsx
-    │   │   ├── Icon.tsx
-    │   │   ├── Pill.tsx
-    │   │   ├── SortMenu.tsx
-    │   ├── 📁layout
-    │   │   ├── Footer.tsx
-    │   │   ├── Header.tsx
-    │   │   ├── Layout.tsx
-    │   │   └── 📁sections
-    │   │       ├── FilterSection.tsx
-    │   │       ├── HeroSection.tsx
-    │   │       ├── MadeWithLove.tsx
-    │   │       ├── MainHeader.tsx
-    │   │       ├── Navigation.tsx
-    │   │       ├── PromotionBanner.tsx
-    │   └── .gitkeep
-    ├── 📁constants
-    │   ├── IconName.ts
-    │   ├── index.ts
-    │   └── .gitkeep
-    ├── 📁hooks
-    │   └── useInfiniteScrollObserver.ts
-    ├── 📁interfaces
-    │   ├── index.ts
-    │   └── .gitkeep
-    ├── 📁pages
-    │   ├── 📁api
-    │   │   └── hello.ts
-    │   ├── _app.tsx
-    │   ├── _document.tsx
-    │   └── index.tsx
-    ├── 📁public
-    │   └── 📁assets
-    │       ├── 📁detail-images
-    │       ├── 📁listing-images
-    │       ├── 📁svg
-    │       │   ├── 📁icons
-    │       │   ├── 📁logos
-    │       │   ├── alx-white.svg
-    │       │   ├── alx.svg
-    │       ├── hero-section-image.png
-    │       ├── icons.svg
-    │       ├── sprite.svg
-    │       ├── sprites.svg
-    │   ├── favicon.ico
-    │   ├── site.webmanifest
-    ├── 📁styles
-    │   └── globals.css
+└── 📁alx-listing-app-03
+    └── 📁.vscode
+        ├── settings.json
+    └── 📁components
+        └── 📁booking
+            ├── BookingForm.tsx
+            ├── CancellationPolicy.tsx
+            ├── OrderSummary.tsx
+        └── 📁common
+            ├── Amenities.tsx
+            ├── Button.tsx
+            ├── Card.tsx
+            ├── CardGrid.tsx
+            ├── DatePickerInput.tsx
+            ├── DetailPill.tsx
+            ├── DiscountBadge.tsx
+            ├── FilterMenu.tsx
+            ├── Icon.tsx
+            ├── Pill.tsx
+            ├── PropertyDescription.tsx
+            ├── SortMenu.tsx
+        └── 📁layout
+            └── 📁sections
+                ├── FilterSection.tsx
+                ├── HeroSection.tsx
+                ├── MadeWithLove.tsx
+                ├── MainHeader.tsx
+                ├── Navigation.tsx
+                ├── PromotionBanner.tsx
+            ├── BaseHeader.tsx
+            ├── BaseLayout.tsx
+            ├── Footer.tsx
+            ├── HomeHeader.tsx
+            ├── HomeLayout.tsx
+        └── 📁property
+            ├── BookingSection.tsx
+            ├── PropertyDetail.tsx
+            ├── PropertyDetailBody.tsx
+            ├── ReviewSection.tsx
+        ├── .gitkeep
+    └── 📁constants
+        ├── .gitkeep
+        ├── IconName.ts
+        ├── index.ts
+    └── 📁hooks
+        ├── useInfiniteScrollObserver.ts
+    └── 📁interfaces
+        ├── .gitkeep
+        ├── booking.ts
+        ├── index.ts
+        ├── layout.ts
+        ├── property.ts
+    └── 📁pages
+        └── 📁api
+            ├── hello.ts
+        └── 📁booking
+            ├── index.tsx
+        └── 📁property
+            ├── [id].tsx
+        ├── _app.tsx
+        ├── _document.tsx
+        ├── index.tsx
+    └── 📁public
+        └── 📁assets
+            └── 📁detail-images
+                ├── image19.png
+                ├── image21.png
+                ├── image22.png
+                ├── image24.png
+                ├── image25-1.png
+                ├── image25-2.png
+                ├── image25-3.png
+                ├── image25.png
+            └── 📁listing-images
+                ├── list1.png
+                ├── list10.png
+                ├── list11.png
+                ├── list12.png
+                ├── list13.png
+                ├── list14.png
+                ├── list15.png
+                ├── list16.png
+                ├── list17.png
+                ├── list18.png
+                ├── list19.png
+                ├── list2.png
+                ├── list20.png
+                ├── list3.png
+                ├── list4.png
+                ├── list5.png
+                ├── list6.png
+                ├── list7.png
+                ├── list8.png
+                ├── list9.png
+            └── 📁svg
+                └── 📁icons
+                    └── 📁Bold
+                        └── 📁Map & Location
+                            ├── Map Point.svg
+                        └── 📁Security
+                            ├── Lock.svg
+                    └── 📁Linear
+                        └── 📁Arrows
+                            ├── Alt Arrow Down.svg
+                            ├── Arrow Left.svg
+                            ├── Arrow Right.svg
+                        └── 📁Essentional, UI
+                            ├── Filter.svg
+                        └── 📁School
+                            ├── Case Minimalistic.svg
+                        └── 📁Search
+                            ├── Magnifer.svg
+                    ├── bathtub 1.svg
+                    ├── bed 1.svg
+                    ├── bell 1.svg
+                    ├── broom 1.svg
+                    ├── chef 1.svg
+                    ├── credit-card 1.svg
+                    ├── Date.svg
+                    ├── DIscount.svg
+                    ├── Fav.svg
+                    ├── hot-tub 1.svg
+                    ├── mountain 1.svg
+                    ├── pan 1.svg
+                    ├── people 1.svg
+                    ├── pool 1.svg
+                    ├── profile 1.svg
+                    ├── profile 2.svg
+                    ├── shaker 1.svg
+                    ├── Share.svg
+                    ├── Star 2.svg
+                    ├── sunrise 1.svg
+                    ├── wifi 1.svg
+                └── 📁logos
+                    ├── apartment 1.svg
+                    ├── barn 1.svg
+                    ├── cabin 1.svg
+                    ├── castle-tower 1.svg
+                    ├── cottage 1.svg
+                    ├── farm 1-1.svg
+                    ├── farm 1.svg
+                    ├── home 1.svg
+                    ├── island (1) 1.svg
+                    ├── key-chain 1.svg
+                    ├── living-room 1.svg
+                    ├── mansion 1.svg
+                    ├── palm-tree 1.svg
+                    ├── swimming-pool 1.svg
+                    ├── tent 1.svg
+                    ├── treehouse (1) 1.svg
+                    ├── vacations 1.svg
+                    ├── villa 1.svg
+                ├── alx-white.svg
+                ├── alx.svg
+            ├── hero-section-image.png
+            ├── icons.svg
+            ├── sprite.svg
+            ├── sprites.svg
+        ├── alx.png
+        ├── android-chrome-192x192.png
+        ├── android-chrome-512x512.png
+        ├── apple-touch-icon.png
+        ├── favicon-16x16.png
+        ├── favicon-32x32.png
+        ├── favicon.ico
+        ├── site.webmanifest
+    └── 📁styles
+        ├── globals.css
+    └── 📁utils
+        ├── date.ts
+        ├── icon.ts
+        ├── index.ts
+        ├── slugify.ts
     ├── .gitignore
     ├── .prettierignore
     ├── .prettierrc.json
@@ -111,6 +228,8 @@ This page demonstrates the integration of **PropertyDetail**, **BookingSection**
     ├── next.config.ts
     ├── package-lock.json
     ├── package.json
+    ├── pnpm-lock.yaml
+    ├── pnpm-workspace.yaml
     ├── postcss.config.mjs
     ├── README.md
     ├── tailwind.config.ts
@@ -122,8 +241,8 @@ This page demonstrates the integration of **PropertyDetail**, **BookingSection**
 ## ⚙️ Getting Started
 
 ```bash
-git clone https://github.com/D0nG4667/alx-listing-app-00.git
-cd alx-listing-app-00
+git clone https://github.com/D0nG4667/alx-listing-app-03.git
+cd alx-listing-app-03
 npm install
 npm run dev
 ```
@@ -150,7 +269,7 @@ Visit `http://localhost:3000` to view the app.
 - [x] Tailwind animation (`fade-in`) configured and applied via `tailwind.config.ts`
 - [x] Layout integrated globally via `_app.tsx`
 - [x] Project structure matches modular, scalable architecture
-- [x] Deployed successfully to Vercel at `alxlisting-00.gabcares.xyz`
+- [x] Deployed successfully to Vercel at `alx-listing-app-03.gabcares.xyz`
 
 ---
 
@@ -162,7 +281,7 @@ Visit `http://localhost:3000` to view the app.
 - ✅ Defined `PropertyProps` interface and sample data
 - ✅ Implemented hero section, filters, and listing grid
 - ✅ Integrated Tailwind animations and infinite scroll
-- ✅ Deployed to Vercel at `alxlisting-00.gabcares.xyz`
+- ✅ Deployed to Vercel at `alx-listing-app-03.gabcares.xyz`
 
 ---
 
